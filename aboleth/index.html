@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Aboleth | Chris Jones</title>
+    
+    <!-- Local NeoBrutalism CSS file -->
+    <link rel="stylesheet" href="../neobrutalism.css" />
+    
+    <!-- Google Fonts for Lexend Mega -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend+Mega:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="../style.css">
+    
+    <script>
+      (function() {
+        const saved = localStorage.getItem('theme-preference');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (saved === 'dark' || (!saved && prefersDark)) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+          document.documentElement.classList.add('dark-mode');
+        }
+      })();
+    </script>
+    
+    <link rel="manifest" href="../manifest.json">
+    <link rel="icon" href="../icon-512.png" type="image/png">
+  </head>
+  <body>
+
+    <header>
+      <div class="logo-group">
+        <a href="https://cjones.cymru">
+          <img src="../icon-512.png" alt="CJ logo" style="border-radius: 0; border: none;">
+        </a>
+        <h2 style="margin: 0;">Chris Jones</h2>
+      </div>
+      <nav>
+        <button type="button" class="theme-toggle-btn" onclick="toggleTheme()" aria-label="Toggle theme" title="Toggle dark/light mode">
+          <svg class="sun-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <a href="https://cjones.cymru" style="text-decoration: none;">
+          <button type="button" class="contact-btn">Go Back Home</button>
+        </a>
+      </nav>
+    </header>
+
+<main>
+      <section class="hero-banner bg-purple">
+        <h1>Aboleth</h1>
+        <p>The diary that remembers everything.</p>
+      </section>
+
+      <section style="margin-bottom: 4rem;">
+        <article class="brutalist-box bg-mint" style="padding: 2rem;">
+          <div class="img-container" style="background-color: #1d1c21;">
+            <img src="../images/aboleth-logo.svg" alt="Aboleth logo" style="height: 100%;">
+          </div>
+          <h3 style="margin-top: 0;">What is it?</h3>
+          <p>In Dungeons and Dragons, an aboleth is an ancient, three-eyed sea monster that never forgets a thing. This one is a free, open-source diary that you host yourself.</p>
+          <p>Rate your day, tap what you did and who you saw, and write as much or as little as you like.</p>
+          <p>Connect the services you already use, and it can fill in the rest: sleep, steps, weather, music, games, films, spending and places. It turns all of that into stats and trends, and you can have AI write a summary of each day, week, month and year.</p>
+          <p>Everything is saved as plain markdown files, so your diary is always yours to read, with or without the app.</p>
+          <p>The demo is full of made-up data, so have a poke around!</p>
+
+          <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 2rem;">
+            <a href="https://aboleth-demo.cjones.cymru" target="_blank" style="text-decoration: none;">
+              <button type="button" class="contact-btn" style="background-color: #ffde59;">Try the demo!</button>
+            </a>
+            <a href="https://github.com/c-jones2559/aboleth" target="_blank" style="text-decoration: none;">
+              <button type="button" class="contact-btn" style="background-color: #fff;">View on GitHub</button>
+            </a>
+          </div>
+        </article>
+      </section>
+    </main>
+    <!-- Generic Footer -->
+    <footer class="brutalist-box bg-yellow site-footer">
+      <h2 style="margin: 0;">Thanks for stopping by!</h2>
+      <p style="margin: 0;">I hope you enjoyed checking out my projects.</p>
+      <p style="margin: 1rem 0 0 0; font-size: 0.9rem; font-weight: 700;">&copy; 2026 Chris Jones</p>
+    </footer>
+
+    <script src="../theme.js" defer></script>
+  </body>
+</html>
