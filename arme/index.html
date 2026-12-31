@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>ARME | Chris Jones</title>
+    
+    <!-- Local NeoBrutalism CSS file -->
+    <link rel="stylesheet" href="../neobrutalism.css" />
+    
+    <!-- Google Fonts for Lexend Mega -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend+Mega:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="../style.css">
+    
+    <script>
+      (function() {
+        const saved = localStorage.getItem('theme-preference');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (saved === 'dark' || (!saved && prefersDark)) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+          document.documentElement.classList.add('dark-mode');
+        }
+      })();
+    </script>
+    
+    <link rel="manifest" href="../manifest.json">
+    <link rel="icon" href="../icon-512.png" type="image/png">
+  </head>
+  <body>
+
+    <header>
+      <div class="logo-group">
+        <a href="https://cjones.cymru">
+          <img src="../icon-512.png" alt="CJ logo" style="border-radius: 0; border: none;">
+        </a>
+        <h2 style="margin: 0;">Chris Jones</h2>
+      </div>
+      <nav>
+        <button type="button" class="theme-toggle-btn" onclick="toggleTheme()" aria-label="Toggle theme" title="Toggle dark/light mode">
+          <svg class="sun-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <a href="https://cjones.cymru" style="text-decoration: none;">
+          <button type="button" class="contact-btn">Go Back Home</button>
+        </a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero-banner bg-pink">
+        <h1>ARME</h1>
+        <p>Augmented Reality Music Ensemble</p>
+      </section>
+
+      <section style="margin-bottom: 4rem;">
+        <article class="brutalist-box bg-mint" style="padding: 2rem;">
+          <div class="img-container">
+            <img src="../images/arme-logo.png" alt="ARME project logo">
+          </div>
+          <h3 style="margin-top: 0;">What is it?</h3>
+          <p>When musicians play together, they're constantly making tiny adjustments to stay in time with each other. ARME is an EPSRC-funded research project that studies how they do it, and turns that into virtual musicians who can play along with you.</p>
+          <p>I joined the team at the University of Birmingham as an intern in summer 2026.</p>
+
+          <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 2rem;">
+            <a href="https://arme-project.co.uk" target="_blank" style="text-decoration: none;">
+              <button type="button" class="contact-btn" style="background-color: #ffde59;">Visit the ARME website</button>
+            </a>
+          </div>
+        </article>
+      </section>
+
+      <section>
+        <h2><mark>What I worked on</mark></h2>
+        <div class="grid-container">
+
+          <article class="grid-article brutalist-box bg-purple">
+            <div class="card-content">
+              <h3>Recording musicians</h3>
+              <p style="flex-grow: 0;">If a band records its parts one at a time, nobody can nod each other in. My internship project looked at which cues help a guitarist stay in time when they're playing along to a recording.</p>
+              <p style="margin-top: 1rem;">I built the Python tools for it. They measure the delay in the audio hardware, guide each player through a session, and compare the notes they played with when they should have landed.</p>
+            </div>
+          </article>
+
+          <article class="grid-article brutalist-box bg-blue">
+            <div class="card-content">
+              <h3>Making the maths faster</h3>
+              <p style="flex-grow: 0;">The team had Python code that models how players correct their timing. I converted the core of it to C++, and kept Python for the graphs.</p>
+              <p style="margin-top: 1rem;">On the sample dataset, the full set of scripts went from about 20 minutes to under a minute.</p>
+              <div style="margin-top: 2rem;">
+                <a href="https://github.com/arme-project/ARME-Kalman-Filter-Cpp" target="_blank" style="text-decoration: none;">
+                  <button type="button" class="contact-btn" style="background-color: #fff;">View on GitHub</button>
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+    </main>
+    <!-- Generic Footer -->
+    <footer class="brutalist-box bg-yellow site-footer">
+      <h2 style="margin: 0;">Thanks for stopping by!</h2>
+      <p style="margin: 0;">I hope you enjoyed checking out my projects.</p>
+      <p style="margin: 1rem 0 0 0; font-size: 0.9rem; font-weight: 700;">&copy; 2026 Chris Jones</p>
+    </footer>
+
+    <script src="../theme.js" defer></script>
+  </body>
+</html>

@@ -327,6 +327,17 @@ a.boxlink {
   color: #c4a1ff;
 }
 
+[data-theme="dark"] .hero-banner.bg-pink,
+.dark-mode .hero-banner.bg-pink {
+  border-color: #ff90e8;
+  box-shadow: 8px 8px 0 #ff90e8;
+}
+
+[data-theme="dark"] .hero-banner.bg-pink h1,
+.dark-mode .hero-banner.bg-pink h1 {
+  color: #ff90e8;
+}
+
 [data-theme="dark"] .hero-banner.bg-blue,
 .dark-mode .hero-banner.bg-blue {
   border-color: #90e0ef;

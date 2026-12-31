@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Home server | Chris Jones</title>
+    
+    <!-- Local NeoBrutalism CSS file -->
+    <link rel="stylesheet" href="../neobrutalism.css" />
+    
+    <!-- Google Fonts for Lexend Mega -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend+Mega:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="../style.css">
+    
+    <script>
+      (function() {
+        const saved = localStorage.getItem('theme-preference');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (saved === 'dark' || (!saved && prefersDark)) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+          document.documentElement.classList.add('dark-mode');
+        }
+      })();
+    </script>
+    
+    <link rel="manifest" href="../manifest.json">
+    <link rel="icon" href="../icon-512.png" type="image/png">
+  </head>
+  <body>
+
+    <header>
+      <div class="logo-group">
+        <a href="https://cjones.cymru">
+          <img src="../icon-512.png" alt="CJ logo" style="border-radius: 0; border: none;">
+        </a>
+        <h2 style="margin: 0;">Chris Jones</h2>
+      </div>
+      <nav>
+        <button type="button" class="theme-toggle-btn" onclick="toggleTheme()" aria-label="Toggle theme" title="Toggle dark/light mode">
+          <svg class="sun-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <a href="https://cjones.cymru" style="text-decoration: none;">
+          <button type="button" class="contact-btn">Go Back Home</button>
+        </a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero-banner bg-blue">
+        <h1>Home server</h1>
+        <p>The little box that runs this website.</p>
+      </section>
+
+      <section style="margin-bottom: 4rem;">
+        <article class="brutalist-box bg-mint" style="padding: 2rem;">
+          <div class="img-container">
+            <img src="../images/homeserverSimple1.png" alt="Jellyfin, Nextcloud and Grafana logos">
+          </div>
+          <h3 style="margin-top: 0;">What is it?</h3>
+          <p>This is Savras, a Beelink mini PC that I run as my own server. It hosts my files, films, music and a few of my own projects, including the page you're reading.</p>
+
+          <dl style="display: flex; flex-wrap: wrap; gap: 0 3rem;">
+            <div>
+              <dt>Processor</dt>
+              <dd>Intel N100</dd>
+            </div>
+            <div>
+              <dt>Memory</dt>
+              <dd>16 GB</dd>
+            </div>
+            <div>
+              <dt>System</dt>
+              <dd>Ubuntu Server 24.04</dd>
+            </div>
+            <div>
+              <dt>Storage</dt>
+              <dd>512 GB inside, plus 8 TB of external drives</dd>
+            </div>
+          </dl>
+          <p style="margin-bottom: 0;">The external drives are pooled with mergerfs, so they show up as one big drive.</p>
+        </article>
+      </section>
+
+      <section>
+        <h2><mark>What it runs</mark></h2>
+        <div class="grid-container">
+
+          <article class="grid-article brutalist-box bg-purple">
+            <div class="card-content">
+              <h3>Films, music and books</h3>
+              <dl style="margin-top: 0;">
+                <dt>Jellyfin</dt>
+                <dd>Streams films and TV, like my own Netflix.</dd>
+                <dt>Navidrome</dt>
+                <dd>Does the same for my music library.</dd>
+                <dt>Audiobookshelf</dt>
+                <dd>Looks after audiobooks.</dd>
+              </dl>
+            </div>
+          </article>
+
+          <article class="grid-article brutalist-box bg-pink">
+            <div class="card-content">
+              <h3>Everyday life</h3>
+              <dl style="margin-top: 0;">
+                <dt>Nextcloud</dt>
+                <dd>Stores and syncs my files.</dd>
+                <dt>Vikunja</dt>
+                <dd>Keeps my to-do lists.</dd>
+                <dt>Dawarich</dt>
+                <dd>Maps where I've been.</dd>
+                <dt>Kiwix</dt>
+                <dd>Keeps a copy of a wiki to read offline.</dd>
+              </dl>
+            </div>
+          </article>
+
+          <article class="grid-article brutalist-box bg-orange">
+            <div class="card-content">
+              <h3>Behind the scenes</h3>
+              <dl style="margin-top: 0;">
+                <dt>Grafana</dt>
+                <dd>My monitoring dashboards, built on data from Prometheus.</dd>
+                <dt>ntfy</dt>
+                <dd>Sends me notifications.</dd>
+                <dt>Matrix</dt>
+                <dd>Bridges my Discord and WhatsApp chats into one place.</dd>
+              </dl>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <section style="margin-bottom: 4rem;">
+        <h2><mark>How it fits together</mark></h2>
+        <article class="brutalist-box bg-yellow" style="padding: 2rem; margin-top: 2rem;">
+          <p style="margin-top: 0;">Everything runs in Docker, across about 40 containers. That keeps the services separate, so I can update or break one without taking the rest down with it.</p>
+          <p style="margin-bottom: 0;">When you visit one of my sites, you go through Cloudflare first. Nginx Proxy Manager then handles the HTTPS and sends you to the right container.</p>
+        </article>
+      </section>
+
+      <section>
+        <h2><mark>My projects on it</mark></h2>
+        <div class="grid-container" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr));">
+
+          <a href="https://cjones.cymru/aboleth" class="boxlink">
+            <article class="grid-article brutalist-box bg-purple">
+              <div class="card-content">
+                <h3>Aboleth</h3>
+                <p>My self-hosted diary that remembers everything.</p>
+              </div>
+            </article>
+          </a>
+
+          <a href="https://unwrapper.cjones.cymru" class="boxlink">
+            <article class="grid-article brutalist-box bg-mint">
+              <div class="card-content">
+                <h3>Unwrapper</h3>
+                <p>A web app which is like Spotify Wrapped, but better!</p>
+              </div>
+            </article>
+          </a>
+
+          <a href="https://sesquipedalia.cjones.cymru" class="boxlink">
+            <article class="grid-article brutalist-box bg-yellow">
+              <div class="card-content">
+                <h3>Sesquipedalia</h3>
+                <p>A web app which teaches you a new obscure word every day.</p>
+              </div>
+            </article>
+          </a>
+
+          <a href="https://cjones.cymru/discord" class="boxlink">
+            <article class="grid-article brutalist-box bg-blue">
+              <div class="card-content">
+                <h3>Discord bot</h3>
+                <p>Does a bit of everything, from moderation to fun commands.</p>
+              </div>
+            </article>
+          </a>
+
+        </div>
+      </section>
+    </main>
+    <!-- Generic Footer -->
+    <footer class="brutalist-box bg-yellow site-footer">
+      <h2 style="margin: 0;">Thanks for stopping by!</h2>
+      <p style="margin: 0;">I hope you enjoyed checking out my projects.</p>
+      <p style="margin: 1rem 0 0 0; font-size: 0.9rem; font-weight: 700;">&copy; 2026 Chris Jones</p>
+    </footer>
+
+    <script src="../theme.js" defer></script>
+  </body>
+</html>
